@@ -1,0 +1,3 @@
+العنوان: Python basics: seven tested functions from the Kaggle course
+الوصف: Language fundamentals expressed as small documented functions, with a unit-test suite that runs in one command.
+المهارات: Python, Unit Testing, Problem Solving
